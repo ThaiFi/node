@@ -45,7 +45,7 @@ services:
       # Connect to ThaiFi's public RPC node (P2P) — validator IPs are kept private;
       # your node discovers additional peers automatically from here
       - --trusted-peers
-      - "enode://85b126a437e2552abc041d98a613aa4a1928186eaac403d61a059f9555f380bc3d6166a78e4bb23229bdbe363c4a0a687732725a7cfd1edf7d731223d9049d94@65.21.192.220:31320"
+      - "enode://85b126a437e2552abc041d98a613aa4a1928186eaac403d61a059f9555f380bc3d6166a78e4bb23229bdbe363c4a0a687732725a7cfd1edf7d731223d9049d94@65.21.192.220:31320,enode://76f978b13f90bf3ef0bd4480c9a83bd6be681474705d1371c09891b0145f84af900ba98dbd130258729b7e80f0041e1e6ebe1333c1255268fb03d6c86a054571@65.21.72.239:31403,enode://12b506ddd8fad7f4e1e1ad139a99d5355584defa23703ec1bd7d1238df70bb9ba198d08ece0d7176afb293fc0924bfd2962ec132c1d7c4ad7893580a326250fa@65.108.131.184:30303"
       # Do not use Tempo's public bootnodes (other chains)
       - --tempo.bootnodes-endpoint
       - none
